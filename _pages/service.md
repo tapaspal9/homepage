@@ -9,7 +9,7 @@ nav_order: 2
 
 ## Program Committee
 
-- IEEE Euro S\&P 2027
+- IEEE Euro S&P 2027
 - PKC 2027
 - SPACE 2026
 - ACM CCS 2024, 2026
